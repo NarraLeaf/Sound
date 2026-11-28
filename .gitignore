@@ -139,6 +139,7 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
 # Lock Files
-package-lock.json
+# package-lock.json is committed: the publish workflow installs from it (npm ci), so a release is
+# built with the versions the maintainers build with.
 yarn.lock
 pnpm-lock.yaml
